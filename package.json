@@ -1,0 +1,17 @@
+{
+  "name": "phishing-url-risk-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PhishGuard - a full-stack phishing URL risk analyzer with secure authentication and persistent scan history.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
